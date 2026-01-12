@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Unit 5 Bright 11 - Vocabulary Quiz</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 20px;
+}
+.quiz-container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+h1 {
+    text-align: center;
+}
+.question {
+    margin-bottom: 20px;
+}
+.option {
+    display: block;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+.option.correct {
+    background-color: #c8f7c5;
+    border-color: #27ae60;
+}
+.option.wrong {
+    background-color: #f7c5c5;
+    border-color: #c0392b;
+}
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #555;
+}
+</style>
+</head>
+<body>
+
+<div class="quiz-container">
+<h1>Unit 5 – Bright 11<br>Chọn nghĩa tiếng Việt đúng</h1>
+
+<div class="question">
+<b>1. flying vehicle</b>
+<div class="option" onclick="check(this,false)">A. phương tiện giao thông công cộng</div>
+<div class="option" onclick="check(this,true)">B. phương tiện bay</div>
+<div class="option" onclick="check(this,false)">C. phương tiện tự lái</div>
+<div class="option" onclick="check(this,false)">D. phương tiện dưới lòng đất</div>
+</div>
+
+<div class="question">
+<b>2. sensor</b>
+<div class="option" onclick="check(this,false)">A. bộ xử lí</div>
+<div class="option" onclick="check(this,true)">B. cảm biến</div>
+<div class="option" onclick="check(this,false)">C. màn hình</div>
+<div class="option" onclick="check(this,false)">D. máy phát điện</div>
+</div>
+
+<div class="question">
+<b>3. data</b>
+<div class="option" onclick="check(this,true)">A. dữ liệu</div>
+<div class="option" onclick="check(this,false)">B. tín hiệu</div>
+<div class="option" onclick="check(this,false)">C. chương trình</div>
+<div class="option" onclick="check(this,false)">D. mạng Internet</div>
+</div>
+
+<div class="question">
+<b>4. moving walkway</b>
+<div class="option" onclick="check(this,false)">A. thang máy</div>
+<div class="option" onclick="check(this,true)">B. băng chuyền đi bộ</div>
+<div class="option" onclick="check(this,false)">C. cầu vượt</div>
+<div class="option" onclick="check(this,false)">D. vỉa hè</div>
+</div>
+
+<div class="question">
+<b>5. underground motorway</b>
+<div class="option" onclick="check(this,false)">A. đường cao tốc trên cao</div>
+<div class="option" onclick="check(this,true)">B. đường cao tốc ngầm</div>
+<div class="option" onclick="check(this,false)">C. đường nội đô</div>
+<div class="option" onclick="check(this,false)">D. đường hầm đi bộ</div>
+</div>
+
+<div class="footer">
+Click đáp án: <span style="color:green">xanh = đúng</span>, <span style="color:red">đỏ = sai</span>
+</div>
+</div>
+
+<script>
+function check(element, isCorrect) {
+    if (isCorrect) {
+        element.classList.add("correct");
+    } else {
+        element.classList.add("wrong");
+    }
+}
+</script>
+
+</body>
+</html>
